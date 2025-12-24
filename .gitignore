@@ -1,0 +1,21 @@
+# Python files (tidak diperlukan untuk Vercel)
+*.py
+*.pkl
+__pycache__/
+*.pyc
+
+# Dependencies
+node_modules/
+
+# Vercel
+.vercel
+
+# Environment
+.env
+.env.local
+
+# Old Flask files
+Procfile
+requirements.txt
+templates/
+model/
